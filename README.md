@@ -1,6 +1,6 @@
 # Hi, I'm Bar 👋
 
-**Builder of AI agents and automations at Danu Agentic**
+**Building [Danu Agentic](https://www.danu-agency.ai) and [ChatbotPR](https://www.chatbotpr.ai)** · AI agents, business automation and AI visibility
 
 I design agentic AI systems that take real work off people's plates: agents that research, decide and act across the tools a business already uses.
 
@@ -11,6 +11,14 @@ I design agentic AI systems that take real work off people's plates: agents that
 - **CRM and sales automation** (lead routing, enrichment, follow-ups)
 - **LLM integrations** with Claude and other models
 
+## 🚀 Projects
+
+| Project | What it is |
+|---|---|
+| [Danu Agentic](https://www.danu-agency.ai) | Agency that designs, builds and maintains business automations and AI agents (follow-ups, data entry, scheduling, reporting). Automations are priced at one third of what the task costs by hand. |
+| [ChatbotPR](https://www.chatbotpr.ai) | AI visibility service that helps businesses get cited and recommended by ChatGPT, Gemini, Claude and Perplexity. It works with five clients at a time, one per niche. |
+| AI visibility tracking | Reporting that combines Google search numbers with Bing's AI answer data, to track how a site shows up in classic search and in AI answers. |
+
 ## 🛠️ Tools I use
 
 `Python` · `JavaScript` · `n8n` · `Claude / LLM APIs` · `REST APIs & webhooks` · `Pipedrive` · `Google Workspace`
@@ -18,4 +26,5 @@ I design agentic AI systems that take real work off people's plates: agents that
 ## 📫 Get in touch
 
 - 🌐 Portfolio: [barkimj.github.io](https://barkimj.github.io)
+- 💼 LinkedIn: [John Morris](https://www.linkedin.com/in/john-morris-12276935b)
 - 🐙 GitHub: [barkimj](https://github.com/barkimj)
