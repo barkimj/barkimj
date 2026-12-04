@@ -1,4 +1,4 @@
-# Hi, I'm Bar 👋
+# Hi, I'm John Morris 👋
 
 **Building [Danu Agentic](https://www.danu-agency.ai) and [ChatbotPR](https://www.chatbotpr.ai)** · AI agents, business automation and AI visibility
 
